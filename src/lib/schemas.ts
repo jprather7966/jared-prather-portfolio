@@ -51,3 +51,22 @@ export type Experience = z.infer<typeof experience>;
 export const careerSchema = z.object({ career: z.array(experience) });
 export const educationSchema = z.object({ education: z.array(experience) });
 export const socialSchema = z.object({ socials: z.array(iconLink) });
+
+function isTimeZone(timeZone: string) {
+  try {
+    new Intl.DateTimeFormat("en-US", { timeZone });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** "Currently based in" card on the home page (`home.json` → `location`). */
+export const locationSchema = z.object({
+  city: z.string(),
+  timeZone: z.string().refine(isTimeZone, "Unknown IANA time zone"),
+  latitude: z.number().min(-90).max(90),
+  longitude: z.number().min(-180).max(180),
+  zoom: z.number().int().min(1).max(18).default(11),
+});
+export type Location = z.infer<typeof locationSchema>;

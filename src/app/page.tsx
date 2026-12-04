@@ -1,10 +1,12 @@
 import Experience from "@/components/Experience";
 import LinkWithIcon from "@/components/LinkWithIcon";
+import LocationCard from "@/components/LocationCard";
 import Projects from "@/components/Projects";
 import Socials from "@/components/Socials";
 import SwipeCards from "@/components/SwipeCards";
 import { Button } from "@/components/ui/Button";
 import projectsData from "@/data/projects.json";
+import { locationSchema } from "@/lib/schemas";
 import { ArrowRightIcon, FileDown } from "lucide-react";
 import Link from "next/link";
 
@@ -19,6 +21,7 @@ export default function Home() {
     resume: string | null;
   };
   const hasProjects = projectsData.projects.length > 0;
+  const location = locationSchema.parse(homeContent.location);
 
   return (
     <article className="mt-8 flex flex-col gap-16 pb-16">
@@ -55,6 +58,8 @@ export default function Home() {
       </section>
 
       <Experience />
+
+      <LocationCard location={location} />
 
       {hasProjects && (
         <section className="flex flex-col gap-8">

@@ -5,5 +5,12 @@
     "description": "A sentence or two about what you do and what you're into."
   },
   "photos": [],
-  "resume": null
+  "resume": null,
+  "location": {
+    "city": "Atlanta, GA",
+    "timeZone": "America/New_York",
+    "latitude": 33.749,
+    "longitude": -84.388,
+    "zoom": 11
+  }
 }

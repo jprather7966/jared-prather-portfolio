@@ -257,6 +257,23 @@
 }
 
 @layer components {
+  /* Leaflet map in LocationCard. Doubled class beats leaflet.css's own rules. */
+  .location-map.leaflet-container {
+    background: hsl(var(--muted));
+    font-family: inherit;
+  }
+
+  .location-map.leaflet-container .leaflet-control-attribution {
+    background: hsl(var(--background) / 0.75);
+    color: hsl(var(--muted-foreground));
+    font-size: 10px;
+    border-top-left-radius: 0.25rem;
+  }
+
+  .location-map.leaflet-container .leaflet-control-attribution a {
+    color: hsl(var(--foreground));
+  }
+
   /* Minimal prose customizations - let typography plugin handle most styling */
   .prose {
     /* Use your design system colors */
