@@ -1,5 +1,4 @@
 import Link from "next/link";
-import ThemePicker from "./ThemePicker";
 
 import routesData from "@/data/routes.json";
 
@@ -15,7 +14,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-background/75 backdrop-blur-sm">
       <div className="mx-auto max-w-3xl px-8 py-6">
-        <nav className="flex items-center justify-between">
+        <nav className="flex items-center">
           <ul className="flex gap-4 sm:gap-8">
             {navLinks.map((nav, id) => (
               <li key={id} className="link">
@@ -25,9 +24,6 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <div className="flex gap-2 sm:gap-4">
-            <ThemePicker />
-          </div>
         </nav>
       </div>
     </header>

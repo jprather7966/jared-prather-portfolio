@@ -1,6 +1,7 @@
 import Experience from "@/components/Experience";
 import LinkWithIcon from "@/components/LinkWithIcon";
 import LocationCard from "@/components/LocationCard";
+import ThemeCard from "@/components/ThemeCard";
 import Projects from "@/components/Projects";
 import Socials from "@/components/Socials";
 import SwipeCards from "@/components/SwipeCards";
@@ -59,7 +60,10 @@ export default function Home() {
 
       <Experience />
 
-      <LocationCard location={location} />
+      <section className="grid gap-4 md:grid-cols-2">
+        <LocationCard location={location} />
+        <ThemeCard />
+      </section>
 
       {hasProjects && (
         <section className="flex flex-col gap-8">
