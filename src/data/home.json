@@ -4,7 +4,7 @@
     "tagline": "Software engineer",
     "description": "I'm a full stack developer by trade. I enjoy making code that scales and crafting clean user designs. Seeing my code affects people day to day is what keeps me building."
   },
-  "photos": [],
+  "photo": "/img/profile-photo.jpg",
   "resume": "/Jared-Prather-Resume.pdf",
   "location": {
     "city": "Atlanta, GA",

@@ -1,11 +1,11 @@
 import AccentText from "@/components/AccentText";
 import Experience from "@/components/Experience";
+import ImageWithSkeleton from "@/components/ImageWithSkeleton";
 import LinkWithIcon from "@/components/LinkWithIcon";
 import LocationCard from "@/components/LocationCard";
 import ThemeCard from "@/components/ThemeCard";
 import Projects from "@/components/Projects";
 import Socials from "@/components/Socials";
-import SwipeCards from "@/components/SwipeCards";
 import { Button } from "@/components/ui/Button";
 import projectsData from "@/data/projects.json";
 import { locationSchema } from "@/lib/schemas";
@@ -17,9 +17,9 @@ import homeContent from "@/data/home.json";
 const PROJECT_LIMIT = 2;
 
 export default function Home() {
-  const { introduction, photos, resume } = homeContent as {
+  const { introduction, photo, resume } = homeContent as {
     introduction: typeof homeContent.introduction;
-    photos: string[];
+    photo: string | null;
     resume: string | null;
   };
   const hasProjects = projectsData.projects.length > 0;
@@ -27,9 +27,19 @@ export default function Home() {
 
   return (
     <article className="mt-8 flex flex-col gap-16 pb-16">
-      <section className="flex flex-col items-start gap-8 md:flex-row-reverse md:items-center md:justify-between">
-        {photos.length > 0 && (
-          <SwipeCards photos={photos} className="md:mr-8" />
+      <section className="flex flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
+        {photo && (
+          <ImageWithSkeleton
+            src={photo}
+            alt="Photo of Jared Prather"
+            width={175}
+            height={233}
+            sizes="175px"
+            quality={85}
+            priority
+            containerClassName="h-[233px] w-[175px] shrink-0 rounded-lg shadow-lg md:ml-8"
+            className="h-full w-full object-cover"
+          />
         )}
 
         <div className="flex max-w-[320px] flex-col sm:max-w-full">
