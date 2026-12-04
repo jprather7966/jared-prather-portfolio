@@ -1,16 +1,31 @@
 {
   "career": [
     {
-      "name": "Company Name",
-      "href": "https://example.com",
-      "logo": "",
+      "name": "NCR Voyix",
+      "href": "https://www.ncrvoyix.com/industry/restaurants",
+      "logo": "/img/ncr-voyix-logo.png",
       "positions": [
         {
-          "title": "Job Title",
-          "start": "Jan 2024",
+          "title": "Software Engineer",
+          "start": "May 2023",
           "description": [
-            "What you built or owned, and the impact it had.",
-            "Another accomplishment, ideally with a number in it."
+            "Engineered customer lookup and assignment (touchscreen React/Redux UI, new Go endpoints) and surfaced loyalty promotions on the ticket. Refactored loyalty evaluation to run at key checkpoints instead of on every ticket edit, removing an estimated 200–500 ms remote call from most updates.",
+            "Shipped non-blocking credit card authorization with dual pin pad support, replacing a full-screen payment modal with background payment tracking and status indicators so cashiers can keep working on other orders while a pin pad authorizes. Built the frontend that shows cashiers in real time which pin pad is processing an order, and handled error routing for busy and unavailable payment terminals."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NCR Voyix",
+      "href": "https://www.ncrvoyix.com/industry/restaurants",
+      "logo": "/img/ncr-voyix-logo.png",
+      "positions": [
+        {
+          "title": "Software Developer Intern",
+          "start": "May 2022",
+          "end": "August 2022",
+          "description": [
+            "Built a React and Material UI frontend for a restaurant management platform, including an online order manager and an order status dashboard for tracking both online and in-person orders in real time."
           ]
         }
       ]

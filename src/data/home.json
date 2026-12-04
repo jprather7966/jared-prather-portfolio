@@ -1,11 +1,11 @@
 {
   "introduction": {
-    "greeting": "hi, i'm jared. 👋",
-    "tagline": "software engineer",
-    "description": "A sentence or two about what you do and what you're into."
+    "greeting": "Hey, I'm **Jared** 👋",
+    "tagline": "Software engineer",
+    "description": "I'm a full stack developer by trade. I enjoy making code that scales and crafting clean user designs. Seeing my code affects people day to day is what keeps me building."
   },
   "photos": [],
-  "resume": null,
+  "resume": "/Jared-Prather-Resume.pdf",
   "location": {
     "city": "Atlanta, GA",
     "timeZone": "America/New_York",
