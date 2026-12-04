@@ -1,7 +1,12 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  darkMode: "selector",
+  // dark: variants apply under the three dark Catppuccin flavors (and the
+  // system "dark" fallback set by next-themes before a flavor is picked).
+  darkMode: [
+    "variant",
+    "&:is([data-flavor=frappe] *, [data-flavor=macchiato] *, [data-flavor=mocha] *, [data-flavor=dark] *)",
+  ],
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",

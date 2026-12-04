@@ -1,20 +1,29 @@
 "use client";
 
+import { flavorIds, isDarkTheme } from "@/lib/theme";
 import { ThemeProvider, useTheme } from "next-themes";
 import React, { useEffect } from "react";
 import { Toaster } from "sonner";
+import { AccentProvider } from "./AccentProvider";
 
 export default function Providers({ children }: { children: React.ReactNode }) {
   return (
+    // The flavor lives on <html data-flavor="...">. Until a visitor picks one it
+    // follows the system as "light"/"dark", which globals.css maps to
+    // Latte/Mocha. color-scheme is set per flavor in CSS, not by next-themes.
     <ThemeProvider
+      attribute="data-flavor"
+      themes={flavorIds}
       enableSystem
-      attribute="class"
+      enableColorScheme={false}
       defaultTheme="system"
       disableTransitionOnChange
     >
-      <ThemeColorUpdater />
-      {children}
-      <ToastProvider />
+      <AccentProvider>
+        <ThemeColorUpdater />
+        {children}
+        <ToastProvider />
+      </AccentProvider>
     </ThemeProvider>
   );
 }
@@ -26,7 +35,7 @@ function ToastProvider() {
     <Toaster
       className="mt-12"
       position="top-right"
-      theme={resolvedTheme === "dark" ? "dark" : "light"}
+      theme={isDarkTheme(resolvedTheme) ? "dark" : "light"}
     />
   );
 }
