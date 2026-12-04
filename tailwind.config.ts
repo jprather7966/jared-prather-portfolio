@@ -62,8 +62,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: "var(--font-sans)",
-        serif: "var(--font-serif)",
+        sans: "var(--font-geist-sans)",
+        mono: "var(--font-mono)",
       },
       keyframes: {
         "accordion-down": {

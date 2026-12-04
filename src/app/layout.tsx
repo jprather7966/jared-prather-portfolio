@@ -4,18 +4,15 @@ import Providers from "@/components/Providers";
 import { accentInitScript } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import type { Metadata, Viewport } from "next";
-import { Calistoga, Inter } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
+import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+// Geist (sans) comes from Vercel's `geist` package; Next 14's Google Fonts
+// list predates it. It sets --font-geist-sans.
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-sans",
-  weight: ["400", "500", "600", "700"],
-});
-const calistoga = Calistoga({
-  subsets: ["latin"],
-  variable: "--font-serif",
-  weight: ["400"],
+  variable: "--font-mono",
 });
 
 export const metadata: Metadata = {
@@ -45,8 +42,8 @@ export default function RootLayout({
       <body
         className={cn(
           "min-h-screen bg-background font-sans antialiased",
-          inter.variable,
-          calistoga.variable,
+          GeistSans.variable,
+          jetbrainsMono.variable,
         )}
       >
         <Providers>
