@@ -1,3 +1,4 @@
+import AccentText from "@/components/AccentText";
 import Experience from "@/components/Experience";
 import LinkWithIcon from "@/components/LinkWithIcon";
 import LocationCard from "@/components/LocationCard";
@@ -33,7 +34,7 @@ export default function Home() {
 
         <div className="flex max-w-[320px] flex-col sm:max-w-full">
           <h1 className="title text-balance text-4xl sm:text-5xl">
-            {introduction.greeting}
+            <AccentText text={introduction.greeting} />
           </h1>
 
           <p className="mt-2 text-sm font-medium sm:text-base">
