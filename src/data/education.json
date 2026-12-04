@@ -1,0 +1,17 @@
+{
+  "education": [
+    {
+      "name": "University Name",
+      "href": "https://example.edu",
+      "logo": "",
+      "positions": [
+        {
+          "title": "BS in Your Major",
+          "start": "Aug 2018",
+          "end": "May 2022",
+          "description": ["Honors, minor, activities, or relevant coursework."]
+        }
+      ]
+    }
+  ]
+}

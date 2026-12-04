@@ -1,0 +1,19 @@
+{
+  "career": [
+    {
+      "name": "Company Name",
+      "href": "https://example.com",
+      "logo": "",
+      "positions": [
+        {
+          "title": "Job Title",
+          "start": "Jan 2024",
+          "description": [
+            "What you built or owned, and the impact it had.",
+            "Another accomplishment, ideally with a number in it."
+          ]
+        }
+      ]
+    }
+  ]
+}

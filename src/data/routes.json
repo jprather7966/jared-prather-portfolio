@@ -1,0 +1,23 @@
+{
+  "routes": [
+    { "path": "/", "name": "home", "description": "Home", "showInNav": true },
+    {
+      "path": "/projects",
+      "name": "projects",
+      "description": "Projects",
+      "showInNav": false
+    },
+    {
+      "path": "/contact",
+      "name": "contact",
+      "description": "Contact form",
+      "showInNav": true
+    },
+    {
+      "path": "/privacy",
+      "name": "privacy",
+      "description": "Privacy policy",
+      "showInNav": false
+    }
+  ]
+}
