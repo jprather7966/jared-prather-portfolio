@@ -2,7 +2,17 @@ _Last Updated: Dec 2026_
 
 ## TL;DR
 
-This site doesn't track you. There are no accounts, no ads, and no tracking cookies.
+There are no accounts, no ads, and no cookies. I use privacy-friendly analytics to see which pages get visited, and that's it.
+
+## Analytics
+
+This site uses [Vercel Web Analytics](https://vercel.com/docs/analytics/privacy-policy) to count page views. It doesn't use cookies and doesn't identify you personally. It records:
+
+- the page you visited and the site that referred you
+- your browser, operating system, and device type
+- your approximate country
+
+Visits are grouped using a hash of the request that resets every 24 hours, so you can't be tracked across days or across other websites. Your IP address isn't stored. I only see aggregate numbers, and I don't sell or share them.
 
 ## Contacting me
 

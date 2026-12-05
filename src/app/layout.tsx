@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Providers from "@/components/Providers";
 import { accentInitScript } from "@/lib/theme";
 import { cn } from "@/lib/utils";
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { JetBrains_Mono } from "next/font/google";
@@ -53,6 +54,7 @@ export default function RootLayout({
           </div>
           <Footer />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
