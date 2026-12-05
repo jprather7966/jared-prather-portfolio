@@ -1,6 +1,6 @@
 "use client";
 
-import { flavorIds, isDarkTheme } from "@/lib/theme";
+import { DEFAULT_FLAVOR, flavorIds, isDarkTheme } from "@/lib/theme";
 import { ThemeProvider, useTheme } from "next-themes";
 import React, { useEffect } from "react";
 import { Toaster } from "sonner";
@@ -9,14 +9,14 @@ import { AccentProvider } from "./AccentProvider";
 export default function Providers({ children }: { children: React.ReactNode }) {
   return (
     // The flavor lives on <html data-flavor="...">. Until a visitor picks one it
-    // follows the system as "light"/"dark", which globals.css maps to
-    // Latte/Mocha. color-scheme is set per flavor in CSS, not by next-themes.
+    // is Macchiato, whatever the system preference. color-scheme is set per
+    // flavor in CSS, not by next-themes.
     <ThemeProvider
       attribute="data-flavor"
       themes={flavorIds}
-      enableSystem
+      enableSystem={false}
       enableColorScheme={false}
-      defaultTheme="system"
+      defaultTheme={DEFAULT_FLAVOR}
       disableTransitionOnChange
     >
       <AccentProvider>

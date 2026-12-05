@@ -40,14 +40,18 @@ export function isAccent(value: unknown): value is Accent {
   return accents.includes(value as Accent);
 }
 
+export const DEFAULT_FLAVOR: Flavor = "macchiato";
+
 /**
- * Maps a next-themes resolved theme to a flavor. "light"/"dark" come from the
- * system preference (or the old light/dark toggle) and map to Latte/Mocha.
+ * Maps a next-themes resolved theme to a flavor. "light"/"dark" may still be
+ * saved from the old light/dark toggle and map to Latte/Mocha.
  */
 export function toFlavor(theme: string | undefined): Flavor {
   if (theme === "light") return "latte";
   if (theme === "dark") return "mocha";
-  return flavorIds.includes(theme as Flavor) ? (theme as Flavor) : "mocha";
+  return flavorIds.includes(theme as Flavor)
+    ? (theme as Flavor)
+    : DEFAULT_FLAVOR;
 }
 
 export function isDarkTheme(theme: string | undefined): boolean {

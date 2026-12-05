@@ -5,11 +5,11 @@
 @layer base {
   /*
    * Catppuccin flavors, from @catppuccin/palette (HSL channels).
-   * <html data-flavor> is set by next-themes; "light"/"dark" are the
-   * follow-the-system values used until a visitor picks a flavor.
+   * <html data-flavor> is set by next-themes and defaults to Macchiato.
+   * "light"/"dark" may still be saved from the old light/dark toggle and
+   * map to Latte/Mocha.
    */
   /* Latte */
-  :root,
   [data-flavor="latte"],
   [data-flavor="light"] {
     color-scheme: light;
@@ -72,7 +72,9 @@
     --ctp-crust: 229.4 19.5% 17.1%;
   }
 
-  /* Macchiato */
+  /* Macchiato. :where() keeps the fallback at zero specificity, so any
+     data-flavor selector above or below wins over it. */
+  :where(:root),
   [data-flavor="macchiato"] {
     color-scheme: dark;
     --ctp-rosewater: 10 57.7% 89.8%;
