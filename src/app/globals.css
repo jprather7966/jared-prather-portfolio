@@ -135,9 +135,9 @@
     --ctp-crust: 240 22.7% 8.6%;
   }
 
-  /* Accent: <html data-accent>, set by the theme picker. Defaults to mauve. */
+  /* Accent: <html data-accent>, set by the theme picker. Defaults to teal. */
   :root {
-    --ctp-accent: var(--ctp-mauve);
+    --ctp-accent: var(--ctp-teal);
   }
   [data-accent="rosewater"] {
     --ctp-accent: var(--ctp-rosewater);

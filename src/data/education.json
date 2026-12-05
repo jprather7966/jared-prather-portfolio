@@ -1,17 +1,31 @@
 {
   "education": [
     {
-      "name": "University Name",
-      "href": "https://example.edu",
-      "logo": "",
+      "name": "Auburn University",
+      "href": "https://www.auburn.edu/",
+      "logo": "/img/auburn-logo.jpg",
       "positions": [
         {
-          "title": "BS in Your Major",
-          "start": "Aug 2018",
-          "end": "May 2022",
-          "description": ["Honors, minor, activities, or relevant coursework."]
+          "title": "BS in Computer Science",
+          "start": "Aug 2019",
+          "end": "May 2023",
+          "description": ["Graduated with a minor in entreprenurship.","Lead director for AuburnHacks hackathon for 2 years", "1st place winner of AuburnHacks 2020 as a freshman"]
+        }
+      ]
+    },
+    {
+      "name": "TrueCoders",
+      "href": "https://truecoders.io/",
+      "logo": "/img/true-coders-logo.png",
+      "positions": [
+        {
+          "title": "Coding Bootcamp Certificate and Teaching Assistant",
+          "start": "Jun 2019",
+          "end": "Aug 2019",
+          "description": ["Supervised class of 20 students while checking for syntax errors and providing assistance on improving one`s code.","Provided students with one-on-one tutoring and regular out of class assistance."]
         }
       ]
     }
+
   ]
 }

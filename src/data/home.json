@@ -1,8 +1,8 @@
 {
   "introduction": {
     "greeting": "Hey, I'm **Jared** 👋",
-    "tagline": "Software engineer",
-    "description": "I'm a full stack developer by trade. I enjoy making code that scales and crafting clean user designs. Seeing my code affects people day to day is what keeps me building."
+    "tagline": "Software engineer based in Atlanta",
+    "description": "I'm a full stack developer by trade. I enjoy making code that scales and crafting clean user designs. Seeing how my code affects people day to day is what keeps me building."
   },
   "photo": "/img/profile-photo.jpg",
   "resume": "/Jared-Prather-Resume.pdf",

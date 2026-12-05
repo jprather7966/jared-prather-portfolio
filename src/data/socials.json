@@ -9,6 +9,11 @@
       "name": "GitHub",
       "href": "https://github.com/jprather7966",
       "icon": "github"
+    },
+    {
+      "name": "Email",
+      "href": "https://jaredprather.com/contact",
+      "icon": "mail"
     }
   ]
 }
