@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Jared Prather",
   description: "Jared Prather's portfolio: work experience and education.",
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    icon: [{ url: "/icon.png", type: "image/svg+xml" }],
   },
 };
 
