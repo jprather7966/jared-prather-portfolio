@@ -33,7 +33,7 @@ export const accents = [
 
 export type Accent = (typeof accents)[number];
 
-export const DEFAULT_ACCENT: Accent = "mauve";
+export const DEFAULT_ACCENT: Accent = "teal";
 export const ACCENT_STORAGE_KEY = "accent";
 
 export function isAccent(value: unknown): value is Accent {
